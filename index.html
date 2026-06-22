@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/decorative.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/avatar/default-avatar.jpg" alt="我的头像" class="avatar">
+                <h1>小明的小世界</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="active">首页</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="grades.html">成绩展示</a></li>
+                    <li><a href="photos.html">照片集</a></li>
+                    <li><a href="contact.html">联系方式</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main>
+        <!-- 浮动装饰图形 -->
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <!-- Banner轮播图 -->
+        <section class="banner">
+            <div class="banner-container">
+                <div class="banner-slide active">
+                    <img src="images/banner/school-life.jpg" alt="校园生活" class="banner-image">
+                    <div class="banner-content">
+                        <h2>快乐校园生活</h2>
+                        <p>在知识的海洋里探索，在友谊的陪伴中成长</p>
+                    </div>
+                </div>
+                <div class="banner-slide">
+                    <img src="images/banner/reading-time.jpg" alt="阅读时光" class="banner-image">
+                    <div class="banner-content">
+                        <h2>阅读时光</h2>
+                        <p>每一本书都是一扇窗，让我看到更广阔的世界</p>
+                    </div>
+                </div>
+                <div class="banner-slide">
+                    <img src="images/banner/sports-day.jpg" alt="运动时光" class="banner-image">
+                    <div class="banner-content">
+                        <h2>运动时光</h2>
+                        <p>健康的身体是快乐学习的基石</p>
+                    </div>
+                </div>
+                <div class="banner-slide">
+                    <img src="images/banner/art-class.jpg" alt="艺术课堂" class="banner-image">
+                    <div class="banner-content">
+                        <h2>艺术课堂</h2>
+                        <p>用画笔记录美好的童年时光</p>
+                    </div>
+                </div>
+            </div>
+            <button class="banner-prev" onclick="changeSlide(-1)">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="banner-next" onclick="changeSlide(1)">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="banner-dots">
+                <span class="dot active" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+                <span class="dot" onclick="currentSlide(4)"></span>
+            </div>
+        </section>
+
+        <!-- 欢迎区域 -->
+        <section class="hero">
+            <div class="container">
+                <h2>欢迎来到我的小世界！</h2>
+                <p>我是一个热爱学习的小学生，喜欢探索新知识</p>
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn btn-primary">了解我</a>
+                    <a href="grades.html" class="btn btn-secondary">查看成绩</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 兴趣爱好 -->
+        <section class="interests decorative-section">
+            <div class="container">
+                <h2 class="title-decoration">我的兴趣爱好</h2>
+                <div class="interests-grid">
+                    <div class="interest-card">
+                        <div class="card-corner top-left"></div>
+                        <div class="card-corner bottom-right"></div>
+                        <i class="fas fa-book"></i>
+                        <h3>阅读</h3>
+                        <p>喜欢读故事书和科普读物</p>
+                    </div>
+                    <div class="interest-card rainbow-border">
+                        <div class="card-corner top-right"></div>
+                        <div class="card-corner bottom-left"></div>
+                        <i class="fas fa-palette"></i>
+                        <h3>绘画</h3>
+                        <p>喜欢用彩笔描绘美丽的图画</p>
+                    </div>
+                    <div class="interest-card">
+                        <i class="fas fa-running"></i>
+                        <h3>运动</h3>
+                        <p>喜欢跑步和打篮球</p>
+                    </div>
+                    <div class="interest-card rainbow-border">
+                        <i class="fas fa-music"></i>
+                        <h3>音乐</h3>
+                        <p>喜欢唱歌和学习乐器</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 最新动态 -->
+        <section class="latest-news">
+            <div class="container">
+                <h2>最新动态</h2>
+                <div class="news-grid">
+                    <article class="news-item">
+                        <div class="news-date">2024年6月</div>
+                        <h3>获得数学竞赛一等奖</h3>
+                        <p>在学校举办的数学竞赛中获得了第一名，老师很为我骄傲！</p>
+                    </article>
+                    <article class="news-item">
+                        <div class="news-date">2024年5月</div>
+                        <h3>参加校园艺术节</h3>
+                        <p>在校园艺术节上表演了舞蹈节目，同学们都很喜欢。</p>
+                    </article>
+                    <article class="news-item">
+                        <div class="news-date">2024年4月</div>
+                        <h3>环保小卫士</h3>
+                        <p>被评为班级环保小卫士，负责监督同学们垃圾分类。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 成就展示 -->
+        <section class="achievements decorative-section">
+            <div class="container">
+                <h2 class="title-decoration">我的成就</h2>
+                <div class="achievements-grid">
+                    <div class="achievement-item rainbow-border">
+                        <div class="card-corner top-left"></div>
+                        <div class="card-corner bottom-right"></div>
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>优秀学生</h3>
+                        <p>连续三次获得"三好学生"称号</p>
+                    </div>
+                    <div class="achievement-item">
+                        <div class="card-corner top-right"></div>
+                        <div class="card-corner bottom-left"></div>
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>运动健将</h3>
+                        <p>校运动会跑步比赛第二名</p>
+                    </div>
+                    <div class="achievement-item rainbow-border">
+                        <div class="achievement-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>阅读之星</h3>
+                        <p>本学期阅读了50本书籍</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 我的小世界. 用心记录成长的每一天</p>
+            <div class="social-links">
+                <a href="#" title="邮箱"><i class="fas fa-envelope"></i></a>
+                <a href="#" title="微博"><i class="fab fa-weibo"></i></a>
+                <a href="#" title="微信"><i class="fab fa-weixin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/banner.js"></script>
+    <script src="js/decorations.js"></script>
+</body>
+</html>

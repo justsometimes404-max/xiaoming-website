@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系方式 - 我的小世界</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/decorative.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/avatar/default-avatar.jpg" alt="我的头像" class="avatar">
+                <h1>小明的小世界</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="grades.html">成绩展示</a></li>
+                    <li><a href="photos.html">照片集</a></li>
+                    <li><a href="contact.html" class="active">联系方式</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main>
+        <!-- 页面标题 -->
+        <section class="page-title">
+            <div class="container">
+                <h2>联系方式</h2>
+                <p>欢迎与我交流，分享成长故事</p>
+            </div>
+        </section>
+
+        <!-- 联系方式 -->
+        <section class="contact-info">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h4>邮箱联系</h4>
+                        <p>家长邮箱</p>
+                        <a href="mailto:xiaoming@example.com">xiaoming@example.com</a>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h4>电话联系</h4>
+                        <p>家长电话</p>
+                        <p>（请通过学校或家长会获取）</p>
+                    </div>
+
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4>学校地址</h4>
+                        <p>阳光小学</p>
+                        <p>阳光路123号</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 留言板 -->
+        <section class="message-board">
+            <div class="container">
+                <h3>留言板</h3>
+                <p class="message-description">欢迎给我留言，你的鼓励是我前进的动力！</p>
+
+                <form class="message-form">
+                    <div class="form-group">
+                        <label for="name">你的名字</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">你的邮箱</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">留言内容</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> 发送留言
+                    </button>
+                </form>
+
+                <div class="messages-list">
+                    <h4>留言记录</h4>
+                    <div class="message-item">
+                        <div class="message-header">
+                            <span class="message-name">李老师</span>
+                            <span class="message-date">2024年6月20日</span>
+                        </div>
+                        <div class="message-content">
+                            <p>小明最近进步很大，继续保持！</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 社交媒体 -->
+        <section class="social-media">
+            <div class="container">
+                <h3>社交媒体</h3>
+                <p class="social-description">关注我的成长历程</p>
+
+                <div class="social-links-grid">
+                    <a href="#" class="social-link">
+                        <i class="fab fa-weibo"></i>
+                        <span>微博</span>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-weixin"></i>
+                        <span>微信</span>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-qq"></i>
+                        <span>QQ空间</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 我的小世界. 用心记录成长的每一天</p>
+            <div class="social-links">
+                <a href="#" title="邮箱"><i class="fas fa-envelope"></i></a>
+                <a href="#" title="微博"><i class="fab fa-weibo"></i></a>
+                <a href="#" title="微信"><i class="fab fa-weixin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/decorations.js"></script>
+</body>
+</html>

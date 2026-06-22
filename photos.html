@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>照片集 - 我的小世界</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/decorative.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/avatar/default-avatar.jpg" alt="我的头像" class="avatar">
+                <h1>小明的小世界</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="grades.html">成绩展示</a></li>
+                    <li><a href="photos.html" class="active">照片集</a></li>
+                    <li><a href="contact.html">联系方式</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main>
+        <!-- 页面标题 -->
+        <section class="page-title">
+            <div class="container">
+                <h2>照片集</h2>
+                <p>记录美好时光，珍藏成长记忆</p>
+            </div>
+        </section>
+
+        <!-- 照片分类标签 -->
+        <section class="photo-categories">
+            <div class="container">
+                <div class="category-tabs">
+                    <button class="category-tab active" data-category="all">
+                        <i class="fas fa-th"></i> 全部
+                    </button>
+                    <button class="category-tab" data-category="school">
+                        <i class="fas fa-school"></i> 校园生活
+                    </button>
+                    <button class="category-tab" data-category="activities">
+                        <i class="fas fa-hiking"></i> 课外活动
+                    </button>
+                    <button class="category-tab" data-category="sports">
+                        <i class="fas fa-futbol"></i> 运动时光
+                    </button>
+                    <button class="category-tab" data-category="art">
+                        <i class="fas fa-paint-brush"></i> 艺术创作
+                    </button>
+                    <button class="category-tab" data-category="family">
+                        <i class="fas fa-home"></i> 家庭时光
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 照片展示区 -->
+        <section class="photo-gallery decorative-section">
+            <div class="container">
+                <h2 class="title-decoration">照片集</h2>
+                <div class="gallery-grid">
+                    <!-- 校园生活 -->
+                    <div class="photo-item" data-category="school">
+                        <div class="photo-container">
+                            <img src="images/school/classroom.jpg" alt="课堂学习" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>课堂学习</h4>
+                                    <p>认真听讲，积极思考</p>
+                                    <span class="photo-date">2024年6月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="school">
+                        <div class="photo-container">
+                            <img src="images/school/library.jpg" alt="图书馆阅读" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>图书馆阅读</h4>
+                                    <p>沉浸在知识的海洋</p>
+                                    <span class="photo-date">2024年5月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="school">
+                        <div class="photo-container">
+                            <img src="images/school/group-photo.jpg" alt="班级合影" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>班级合影</h4>
+                                    <p>我们的大家庭</p>
+                                    <span class="photo-date">2024年4月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课外活动 -->
+                    <div class="photo-item" data-category="activities">
+                        <div class="photo-container">
+                            <img src="images/activities/scientific-experiment.jpg" alt="科学实验" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>科学实验</h4>
+                                    <p>探索科学的奥秘</p>
+                                    <span class="photo-date">2024年6月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="activities">
+                        <div class="photo-container">
+                            <img src="images/activities/camping.jpg" alt="野外露营" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>野外露营</h4>
+                                    <p>亲近自然，锻炼意志</p>
+                                    <span class="photo-date">2024年5月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="activities">
+                        <div class="photo-container">
+                            <img src="images/activities/volunteer.jpg" alt="志愿活动" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>志愿活动</h4>
+                                    <p>帮助他人，快乐自己</p>
+                                    <span class="photo-date">2024年4月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 运动时光 -->
+                    <div class="photo-item" data-category="sports">
+                        <div class="photo-container">
+                            <img src="images/sports/running.jpg" alt="跑步比赛" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>跑步比赛</h4>
+                                    <p>冲刺终点，挑战自我</p>
+                                    <span class="photo-date">2024年6月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="sports">
+                        <div class="photo-container">
+                            <img src="images/sports/basketball.jpg" alt="篮球训练" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>篮球训练</h4>
+                                    <p>团队合作，共同进步</p>
+                                    <span class="photo-date">2024年5月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="sports">
+                        <div class="photo-container">
+                            <img src="images/sports/swimming.jpg" alt="游泳课" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>游泳课</h4>
+                                    <p>掌握新技能</p>
+                                    <span class="photo-date">2024年4月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 艺术创作 -->
+                    <div class="photo-item" data-category="art">
+                        <div class="photo-container rainbow-border">
+                            <img src="images/art/painting.jpg" alt="水彩画" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>水彩画</h4>
+                                    <p>用色彩表达心情</p>
+                                    <span class="photo-date">2024年6月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="art">
+                        <div class="photo-container">
+                            <img src="images/art/craft.jpg" alt="手工作品" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>手工作品</h4>
+                                    <p>动手创造美好</p>
+                                    <span class="photo-date">2024年5月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="art">
+                        <div class="photo-container rainbow-border">
+                            <img src="images/art/music.jpg" alt="钢琴演奏" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>钢琴演奏</h4>
+                                    <p>用音符传递情感</p>
+                                    <span class="photo-date">2024年4月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 家庭时光 -->
+                    <div class="photo-item" data-category="family">
+                        <div class="photo-container">
+                            <img src="images/family/birthday.jpg" alt="生日派对" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>生日派对</h4>
+                                    <p>温馨的家庭时光</p>
+                                    <span class="photo-date">2024年6月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="family">
+                        <div class="photo-container rainbow-border">
+                            <img src="images/family/trip.jpg" alt="家庭旅行" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>家庭旅行</h4>
+                                    <p>探索世界，增长见识</p>
+                                    <span class="photo-date">2024年5月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="photo-item" data-category="family">
+                        <div class="photo-container">
+                            <img src="images/family/homework.jpg" alt="一起学习" loading="lazy">
+                            <div class="photo-overlay">
+                                <div class="photo-info">
+                                    <h4>一起学习</h4>
+                                    <p>父母的陪伴是最好的礼物</p>
+                                    <span class="photo-date">2024年4月</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 相册统计 -->
+        <section class="photo-stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <i class="fas fa-camera"></i>
+                        <div class="stat-number">156</div>
+                        <div class="stat-label">照片总数</div>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-folder"></i>
+                        <div class="stat-number">6</div>
+                        <div class="stat-label">相册分类</div>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-calendar"></i>
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">更新月份</div>
+                    </div>
+                    <div class="stat-box">
+                        <i class="fas fa-heart"></i>
+                        <div class="stat-number">∞</div>
+                        <div class="stat-label">美好回忆</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 我的小世界. 用心记录成长的每一天</p>
+            <div class="social-links">
+                <a href="#" title="邮箱"><i class="fas fa-envelope"></i></a>
+                <a href="#" title="微博"><i class="fab fa-weibo"></i></a>
+                <a href="#" title="微信"><i class="fab fa-weixin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/decorations.js"></script>
+    <script>
+        // 照片分类功能
+        document.addEventListener('DOMContentLoaded', function() {
+            const categoryTabs = document.querySelectorAll('.category-tab');
+            const photoItems = document.querySelectorAll('.photo-item');
+
+            categoryTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // 移除所有active类
+                    categoryTabs.forEach(t => t.classList.remove('active'));
+                    photoItems.forEach(item => item.style.display = 'none');
+
+                    // 添加active类到当前tab
+                    this.classList.add('active');
+
+                    // 显示对应分类的照片
+                    const category = this.getAttribute('data-category');
+                    if (category === 'all') {
+                        photoItems.forEach(item => {
+                            item.style.display = 'block';
+                        });
+                    } else {
+                        photoItems.forEach(item => {
+                            if (item.getAttribute('data-category') === category) {
+                                item.style.display = 'block';
+                            }
+                        });
+                    }
+                });
+            });
+
+            // 照片懒加载
+            const imageOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px 50px 0px'
+            };
+
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.style.opacity = '0';
+                        img.addEventListener('load', function() {
+                            img.style.transition = 'opacity 0.5s ease';
+                            img.style.opacity = '1';
+                        });
+                        observer.unobserve(img);
+                    }
+                });
+            }, imageOptions);
+
+            document.querySelectorAll('img[loading="lazy"]').forEach(img => {
+                imageObserver.observe(img);
+            });
+        });
+    </script>
+</body>
+</html>

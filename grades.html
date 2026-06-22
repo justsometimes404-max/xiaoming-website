@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>成绩展示 - 我的小世界</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/decorative.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="images/avatar/default-avatar.jpg" alt="我的头像" class="avatar">
+                <h1>小明的小世界</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="about.html">关于我</a></li>
+                    <li><a href="grades.html" class="active">成绩展示</a></li>
+                    <li><a href="photos.html">照片集</a></li>
+                    <li><a href="contact.html">联系方式</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main>
+        <!-- 页面标题 -->
+        <section class="page-title">
+            <div class="container">
+                <h2>成绩展示</h2>
+                <p>记录学习路上的每一个进步</p>
+            </div>
+        </section>
+
+        <!-- 学期概览 -->
+        <section class="semester-overview decorative-section">
+            <div class="container">
+                <h3 class="title-decoration">学期概览</h3>
+                <div class="semester-stats">
+                    <div class="stat-card rainbow-border">
+                        <div class="card-corner top-left"></div>
+                        <div class="card-corner bottom-right"></div>
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">获得奖项</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="card-corner top-right"></div>
+                        <div class="card-corner bottom-left"></div>
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-number">95</div>
+                        <div class="stat-label">平均分</div>
+                    </div>
+                    <div class="stat-card rainbow-border">
+                        <div class="card-corner top-left"></div>
+                        <div class="card-corner bottom-right"></div>
+                        <div class="stat-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="stat-number">5</div>
+                        <div class="stat-label">证书数量</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 各科成绩 -->
+        <section class="subjects">
+            <div class="container">
+                <h3>各科成绩</h3>
+                <div class="subjects-grid">
+                    <div class="subject-card">
+                        <div class="subject-header">
+                            <i class="fas fa-calculator"></i>
+                            <h4>数学</h4>
+                            <div class="subject-score">98分</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill math"></div>
+                        </div>
+                        <div class="subject-details">
+                            <p class="comment">解题思路清晰，计算准确</p>
+                            <p class="rank">班级排名：第2名</p>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-header">
+                            <i class="fas fa-book-open"></i>
+                            <h4>语文</h4>
+                            <div class="subject-score">95分</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill chinese"></div>
+                        </div>
+                        <div class="subject-details">
+                            <p class="comment">阅读理解能力强，作文表达流畅</p>
+                            <p class="rank">班级排名：第5名</p>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-header">
+                            <i class="fas fa-globe"></i>
+                            <h4>英语</h4>
+                            <div class="subject-score">92分</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill english"></div>
+                        </div>
+                        <div class="subject-details">
+                            <p class="comment">口语表达进步明显，词汇量丰富</p>
+                            <p class="rank">班级排名：第8名</p>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-header">
+                            <i class="fas fa-flask"></i>
+                            <h4>科学</h4>
+                            <div class="subject-score">96分</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill science"></div>
+                        </div>
+                        <div class="subject-details">
+                            <p class="comment">实验操作熟练，科学思维活跃</p>
+                            <p class="rank">班级排名：第3名</p>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-header">
+                            <i class="fas fa-running"></i>
+                            <h4>体育</h4>
+                            <div class="subject-score">优秀</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill pe"></div>
+                        </div>
+                        <div class="subject-details">
+                            <p class="comment">各项运动成绩良好，团队合作强</p>
+                            <p class="rank">体育特长生</p>
+                        </div>
+                    </div>
+
+                    <div class="subject-card">
+                        <div class="subject-header">
+                            <i class="fas fa-palette"></i>
+                            <h4>美术</h4>
+                            <div class="subject-score">优秀</div>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill art"></div>
+                        </div>
+                        <div class="subject-details">
+                            <p class="comment">创意丰富，色彩感强</p>
+                            <p class="rank">作品多次展出</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 获奖记录 -->
+        <section class="awards">
+            <div class="container">
+                <h3 class="section-title">获奖记录</h3>
+                <div class="awards-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-content">
+                                <i class="fas fa-trophy"></i>
+                                <span class="timeline-month">6月</span>
+                            </div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-card">
+                                <div class="card-header">
+                                    <div class="medal-icon">
+                                        <i class="fas fa-medal"></i>
+                                    </div>
+                                    <h4>数学竞赛一等奖</h4>
+                                    <div class="card-date">2024年6月</div>
+                                </div>
+                                <div class="card-body">
+                                    <p>在学校举办的数学思维竞赛中获得第一名，展示了出色的逻辑思维能力。</p>
+                                    <div class="achievement-highlights">
+                                        <span class="highlight-item">
+                                            <i class="fas fa-star"></i>
+                                            全校第一
+                                        </span>
+                                        <span class="highlight-item">
+                                            <i class="fas fa-brain"></i>
+                                            逻辑思维强
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-content">
+                                <i class="fas fa-award"></i>
+                                <span class="timeline-month">5月</span>
+                            </div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-card">
+                                <div class="card-header">
+                                    <div class="medal-icon">
+                                        <i class="fas fa-certificate"></i>
+                                    </div>
+                                    <h4>优秀少先队员</h4>
+                                    <div class="card-date">2024年5月</div>
+                                </div>
+                                <div class="card-body">
+                                    <p>被评为校级优秀少先队员，表彰在学习和品德方面的优秀表现。</p>
+                                    <div class="achievement-highlights">
+                                        <span class="highlight-item">
+                                            <i class="fas fa-star"></i>
+                                            校级荣誉
+                                        </span>
+                                        <span class="highlight-item">
+                                            <i class="fas fa-heart"></i>
+                                            品德优良
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-content">
+                                <i class="fas fa-leaf"></i>
+                                <span class="timeline-month">4月</span>
+                            </div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-card">
+                                <div class="card-header">
+                                    <div class="medal-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <h4>环保小卫士</h4>
+                                    <div class="card-date">2024年4月</div>
+                                </div>
+                                <div class="card-body">
+                                    <p>积极参与校园环保活动，被评为班级环保小卫士。</p>
+                                    <div class="achievement-highlights">
+                                        <span class="highlight-item">
+                                            <i class="fas fa-star"></i>
+                                            环保先锋
+                                        </span>
+                                        <span class="highlight-item">
+                                            <i class="fas fa-hands-helping"></i>
+                                            积极参与
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-content">
+                                <i class="fas fa-book"></i>
+                                <span class="timeline-month">3月</span>
+                            </div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-card">
+                                <div class="card-header">
+                                    <div class="medal-icon">
+                                        <i class="fas fa-book-open"></i>
+                                    </div>
+                                    <h4>阅读之星</h4>
+                                    <div class="card-date">2024年3月</div>
+                                </div>
+                                <div class="card-body">
+                                    <p>本学期阅读了50本书籍，获得"阅读之星"称号。</p>
+                                    <div class="achievement-highlights">
+                                        <span class="highlight-item">
+                                            <i class="fas fa-star"></i>
+                                            50本书籍
+                                        </span>
+                                        <span class="highlight-item">
+                                            <i class="fas fa-book-reader"></i>
+                                            阅读达人
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 老师评语 -->
+        <section class="teacher-comments">
+            <div class="container">
+                <h3 class="section-title">老师评语</h3>
+                <div class="comments-grid">
+                    <div class="comment-card">
+                        <div class="comment-header">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="teacher-info">
+                                <h4>张老师</h4>
+                                <span class="teacher-role">班主任</span>
+                                <div class="teacher-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comment-content">
+                            <p>小明同学学习态度端正，课堂上积极发言，乐于助人。各科成绩均衡发展，特别是数学方面表现突出。希望继续保持这种学习热情，不断进步！</p>
+                            <div class="comment-tags">
+                                <span class="tag">学习认真</span>
+                                <span class="tag">乐于助人</span>
+                                <span class="tag">数学突出</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="comment-card">
+                        <div class="comment-header">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-calculator"></i>
+                            </div>
+                            <div class="teacher-info">
+                                <h4>李老师</h4>
+                                <span class="teacher-role">数学老师</span>
+                                <div class="teacher-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comment-content">
+                            <p>小明思维敏捷，解题思路清晰，对数学有浓厚兴趣。课堂上经常提出有深度的问题，展现了很强的逻辑思维能力。期待在数学竞赛中取得好成绩！</p>
+                            <div class="comment-tags">
+                                <span class="tag">思维敏捷</span>
+                                <span class="tag">逻辑性强</span>
+                                <span class="tag">竞赛潜力</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="comment-card">
+                        <div class="comment-header">
+                            <div class="teacher-avatar">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <div class="teacher-info">
+                                <h4>王老师</h4>
+                                <span class="teacher-role">语文老师</span>
+                                <div class="teacher-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comment-content">
+                            <p>小明热爱阅读，表达能力优秀。作文内容丰富，语言流畅。在班级担任语文课代表，认真负责是同学们的好榜样。</p>
+                            <div class="comment-tags">
+                                <span class="tag">热爱阅读</span>
+                                <span class="tag">表达优秀</span>
+                                <span class="tag">责任心强</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 我的小世界. 用心记录成长的每一天</p>
+            <div class="social-links">
+                <a href="#" title="邮箱"><i class="fas fa-envelope"></i></a>
+                <a href="#" title="微博"><i class="fab fa-weibo"></i></a>
+                <a href="#" title="微信"><i class="fab-weixin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/decorations.js"></script>
+</body>
+</html>

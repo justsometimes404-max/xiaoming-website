@@ -1,0 +1,191 @@
+/* 装饰性元素样式 */
+
+/* 浮动装饰图形 */
+.floating-shapes {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.shape {
+    position: absolute;
+    opacity: 0.1;
+    animation: float 6s ease-in-out infinite;
+}
+
+.shape-1 {
+    top: 10%;
+    left: 10%;
+    width: 80px;
+    height: 80px;
+    background: var(--sun-yellow);
+    border-radius: 50%;
+    animation-delay: 0s;
+}
+
+.shape-2 {
+    top: 60%;
+    right: 10%;
+    width: 120px;
+    height: 120px;
+    background: var(--sky-blue);
+    transform: rotate(45deg);
+    animation-delay: 2s;
+}
+
+.shape-3 {
+    bottom: 20%;
+    left: 20%;
+    width: 60px;
+    height: 60px;
+    background: var(--accent-color);
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    animation-delay: 4s;
+}
+
+/* 页面装饰容器 */
+.decorative-section {
+    position: relative;
+}
+
+.decorative-section::before {
+    content: '';
+    position: absolute;
+    top: -50px;
+    right: -50px;
+    width: 100px;
+    height: 100px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    opacity: 0.05;
+    z-index: -1;
+}
+
+.decorative-section::after {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    left: -50px;
+    width: 150px;
+    height: 150px;
+    background: var(--accent-color);
+    border-radius: 30px;
+    opacity: 0.05;
+    z-index: -1;
+    transform: rotate(45deg);
+}
+
+/* 卡片装饰角 */
+.card-corner {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-style: solid;
+    border-width: 0;
+    transition: all 0.3s ease;
+}
+
+.card-corner.top-left {
+    top: 0;
+    left: 0;
+    border-top-width: 3px;
+    border-left-width: 3px;
+    border-color: var(--primary-color) transparent transparent var(--primary-color);
+}
+
+.card-corner.top-right {
+    top: 0;
+    right: 0;
+    border-top-width: 3px;
+    border-right-width: 3px;
+    border-color: var(--primary-color) var(--primary-color) transparent transparent;
+}
+
+.card-corner.bottom-left {
+    bottom: 0;
+    left: 0;
+    border-bottom-width: 3px;
+    border-left-width: 3px;
+    border-color: transparent transparent var(--primary-color) var(--primary-color);
+}
+
+.card-corner.bottom-right {
+    bottom: 0;
+    right: 0;
+    border-bottom-width: 3px;
+    border-right-width: 3px;
+    border-color: transparent var(--primary-color) var(--primary-color) transparent;
+}
+
+/* 标题装饰 */
+.title-decoration {
+    display: inline-block;
+    position: relative;
+}
+
+.title-decoration::before {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, var(--primary-color), var(--sun-yellow), var(--accent-color));
+}
+
+/* 彩虹边框 */
+.rainbow-border {
+    position: relative;
+    background: white;
+    border-radius: 15px;
+}
+
+.rainbow-border::before {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    background: linear-gradient(45deg, var(--primary-color), var(--sun-yellow), var(--accent-color), var(--sky-blue), var(--primary-color));
+    border-radius: 15px;
+    z-index: -1;
+    animation: rainbow-shift 3s linear infinite;
+}
+
+@keyframes rainbow-shift {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+/* 额外的装饰效果 */
+.glow-effect {
+    position: relative;
+}
+
+.glow-effect::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, var(--primary-color), var(--sun-yellow), var(--accent-color), var(--sky-blue));
+    border-radius: inherit;
+    opacity: 0;
+    z-index: -1;
+    transition: opacity 0.3s ease;
+}
+
+.glow-effect:hover::before {
+    opacity: 0.6;
+    animation: rainbow-shift 2s linear infinite;
+}
